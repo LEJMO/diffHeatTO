@@ -91,6 +91,8 @@ See `src/benchmarks/` for individual experiment scripts.
 - CPU: Intel Xeon Gold 6248R (3.00 GHz, 48 cores)
 - GPU: NVIDIA Quadro RTX 5000 (16 GB) -- for 3D 40x40x20 case
 
+- 좋은 컴 쓰시네여~
+
 ## Citation
 
 [Paper citation to be added upon publication]
